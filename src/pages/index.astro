@@ -1,0 +1,61 @@
+---
+import Layout from "@layouts/Layout.astro";
+import Hero from "@components/Hero.astro";
+import Projects from "@components/Projects.astro";
+import Section from "@components/Section.astro";
+import TechBadge from "@components/TechBadge.astro";
+---
+
+<Layout>
+  <Hero />
+
+  <Projects />
+
+  <Section
+    id="focus"
+    kicker="Focus"
+    title="Engineering direction"
+    description="The portfolio emphasizes systems that are boundary-aware, auditable, testable, and clear about what they own."
+  >
+    <div class="card-grid">
+      <article class="card">
+        <h3>Identity and authorization</h3>
+        <p>
+          Actor context, credentials, roles, capabilities, policy evaluation, and persisted
+          authorization decisions.
+        </p>
+        <div class="badges">
+          <TechBadge label="Identity" />
+          <TechBadge label="Authorization" />
+          <TechBadge label="Audit" />
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Backend systems</h3>
+        <p>
+          Go services, PostgreSQL persistence, HTTP APIs, migrations, readiness checks,
+          and integration testing.
+        </p>
+        <div class="badges">
+          <TechBadge label="Go" />
+          <TechBadge label="PostgreSQL" />
+          <TechBadge label="APIs" />
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Security validation</h3>
+        <p>
+          Defensive design first, validation second, remediation third, and professional
+          reporting throughout.
+        </p>
+        <div class="badges">
+          <TechBadge label="Testing" />
+          <TechBadge label="Evidence" />
+          <TechBadge label="Reporting" />
+        </div>
+      </article>
+    </div>
+  </Section>
+</Layout>

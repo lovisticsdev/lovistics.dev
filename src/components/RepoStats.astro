@@ -1,0 +1,30 @@
+---
+interface Props {
+  repositories?: string;
+  primaryStack?: string;
+  projectSource?: string;
+}
+
+const {
+  repositories = "GitHub",
+  primaryStack = "Astro + TypeScript",
+  projectSource = "Repository topics"
+} = Astro.props;
+---
+
+<div class="stat-list" aria-label="Portfolio summary">
+  <div class="stat">
+    <span class="stat-value">{repositories}</span>
+    <span class="stat-label">project source of truth</span>
+  </div>
+
+  <div class="stat">
+    <span class="stat-value">{primaryStack}</span>
+    <span class="stat-label">portfolio stack</span>
+  </div>
+
+  <div class="stat">
+    <span class="stat-value">{projectSource}</span>
+    <span class="stat-label">project filtering model</span>
+  </div>
+</div>

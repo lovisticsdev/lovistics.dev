@@ -1,0 +1,31 @@
+---
+import RepoStats from "./RepoStats.astro";
+---
+
+<section class="hero site-shell">
+  <div class="hero-panel">
+    <span class="hero-eyebrow">Security engineering · backend systems · identity authority</span>
+
+    <h1>Lovistics builds auditable systems.</h1>
+
+    <p class="hero-copy">
+      I design and implement backend systems with clear boundaries, authorization decisions,
+      audit evidence, and repeatable validation. My portfolio connects directly to GitHub so
+      the work shown here stays tied to real repositories.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button primary" href="#projects">View projects</a>
+      <a class="button secondary" href="https://github.com/lovisticsdev" rel="noreferrer" target="_blank">
+        Open GitHub
+      </a>
+    </div>
+  </div>
+
+  <aside class="side-card" aria-label="Portfolio summary">
+    <div>
+      <h2>Portfolio model</h2>
+      <RepoStats />
+    </div>
+  </aside>
+</section>

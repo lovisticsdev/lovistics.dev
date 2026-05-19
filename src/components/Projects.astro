@@ -1,0 +1,16 @@
+---
+import Section from "./Section.astro";
+---
+
+<Section
+  id="projects"
+  kicker="Projects"
+  title="GitHub-connected project feed"
+  description="Batch 2 will fetch repositories from GitHub at build time, filter by repository topics, and render project cards from real repository metadata."
+>
+  <div class="notice">
+    <strong>Project source of truth:</strong> GitHub repositories. Repositories with the
+    <code>portfolio</code> topic will appear here. Repositories with both
+    <code>portfolio</code> and <code>featured</code> will be prioritized.
+  </div>
+</Section>
